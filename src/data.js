@@ -96,7 +96,7 @@ export const tours = [
     title: "Hathiya pathhar",
     date: "March 20, 2025",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque vitae tempore voluptatum maxime reprehenderit eum quod exercitationem fugit, qui corporis.",
+      "Chaube Hazaribagh, Hathia Pathhar, adipisicing elit. Cumque vitae tempore voluptatum maxime reprehenderit eum quod exercitationem fugit, qui corporis.",
     location: "Chaube",
     days: "3",
     price: "20000",
